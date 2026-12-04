@@ -1,36 +1,36 @@
 {
   "version": 1,
   "attribution": "Registrai, builder.registrai.cc, CC BY 4.0",
-  "generated_at": "2026-12-02T21:47:32.299Z",
+  "generated_at": "2026-12-04T01:17:08.925Z",
   "network": {
     "chain_id": 5042,
     "gas_token": "USDC",
     "mainnet_since": "2026-09-16",
-    "block_height": 34330962,
+    "block_height": 34525764,
     "block_time_s": 0.5065,
-    "as_of": "2026-12-02T21:47:32.299Z",
+    "as_of": "2026-12-04T01:17:08.925Z",
     "rpc_url": "https://rpc.mainnet.arc.io",
     "explorer_url": "https://explorer.arc.io"
   },
   "stablecoins": {
-    "usdc_supply": 1714058882.372732,
-    "eurc_supply": 14702087.925333,
-    "as_of": "2026-12-02T21:47:32.299Z",
-    "all_stablecoins_usd": 1727243425.7199998,
-    "tvl_usd": 644568746,
-    "defillama_date": "2026-12-02",
+    "usdc_supply": 1810608784.964171,
+    "eurc_supply": 14642012.859977,
+    "as_of": "2026-12-04T01:17:08.925Z",
+    "all_stablecoins_usd": 1828074762.97,
+    "tvl_usd": 553391969,
+    "defillama_date": "2026-12-04",
     "tokens": [
       {
         "symbol": "USDC",
         "issuer": "Circle",
         "address": "0x3600000000000000000000000000000000000000",
-        "supply": 1714058882.372732
+        "supply": 1810608784.964171
       },
       {
         "symbol": "EURC",
         "issuer": "Circle",
         "address": "0xbef5f6d51cb62b58e6a8f77868681825c6fe21c1",
-        "supply": 14702087.925333
+        "supply": 14642012.859977
       },
       {
         "symbol": "AUDD",
@@ -126,15 +126,15 @@
     "app_payments": 44170,
     "app_usd": 23288211.18,
     "attributed_share_pct": 4.49,
-    "transactions_est": 353000,
+    "transactions_est": 638000,
     "tx_sample": {
       "blocks": 240,
-      "from_block": 34161091,
-      "to_block": 34330962
+      "from_block": 34355893,
+      "to_block": 34525764
     },
     "active_accounts": {
-      "date": "2026-12-01",
-      "count": 13720
+      "date": "2026-12-02",
+      "count": 14541
     }
   },
   "ecosystem": {
