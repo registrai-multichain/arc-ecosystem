@@ -1,36 +1,36 @@
 {
   "version": 1,
   "attribution": "Registrai, builder.registrai.cc, CC BY 4.0",
-  "generated_at": "2026-12-29T07:30:02.938Z",
+  "generated_at": "2026-12-30T06:56:06.898Z",
   "network": {
     "chain_id": 5042,
     "gas_token": "USDC",
     "mainnet_since": "2026-09-16",
-    "block_height": 38872450,
+    "block_height": 39041178,
     "block_time_s": 0.5,
-    "as_of": "2026-12-29T07:30:02.938Z",
+    "as_of": "2026-12-30T06:56:06.898Z",
     "rpc_url": "https://rpc.mainnet.arc.io",
     "explorer_url": "https://explorer.arc.io"
   },
   "stablecoins": {
-    "usdc_supply": 1920344707.932548,
-    "eurc_supply": 21955274.992264,
-    "as_of": "2026-12-29T07:30:02.938Z",
-    "all_stablecoins_usd": 1945874370.62,
-    "tvl_usd": 577883997,
-    "defillama_date": "2026-12-29",
+    "usdc_supply": 1956181201.362215,
+    "eurc_supply": 22267002.3691,
+    "as_of": "2026-12-30T06:56:06.898Z",
+    "all_stablecoins_usd": 1998930356.46,
+    "tvl_usd": 575879609,
+    "defillama_date": "2026-12-30",
     "tokens": [
       {
         "symbol": "USDC",
         "issuer": "Circle",
         "address": "0x3600000000000000000000000000000000000000",
-        "supply": 1920344707.932548
+        "supply": 1956181201.362215
       },
       {
         "symbol": "EURC",
         "issuer": "Circle",
         "address": "0xbef5f6d51cb62b58e6a8f77868681825c6fe21c1",
-        "supply": 21955274.992264
+        "supply": 22267002.3691
       },
       {
         "symbol": "AUDD",
@@ -72,7 +72,7 @@
         "symbol": "GBPA",
         "issuer": "Agant",
         "address": "0xbbe6aab0ed76e90aea0d1cd978ec231c8adcdf8b",
-        "supply": 561976.032369
+        "supply": 560798.499987
       },
       {
         "symbol": "JPYC",
@@ -126,15 +126,15 @@
     "app_payments": 44170,
     "app_usd": 23288211.18,
     "attributed_share_pct": 4.49,
-    "transactions_est": 243000,
+    "transactions_est": 258000,
     "tx_sample": {
       "blocks": 240,
-      "from_block": 38700370,
-      "to_block": 38872450
+      "from_block": 38869098,
+      "to_block": 39041178
     },
     "active_accounts": {
-      "date": "2026-12-28",
-      "count": 6758
+      "date": "2026-12-29",
+      "count": 5125
     }
   },
   "ecosystem": {
